@@ -42,9 +42,14 @@ export default function Home() {
               </span>
             </div>
             <div className="flex flex-col md:flex-row gap-2 md:gap-0 w-full md:w-auto">
-              <Link href="/store" className="w-full md:w-[200px]">
+              <Link href="/patient" className="w-full md:w-[200px]">
                 <div className="w-full md:w-[200px] py-3 text-gray-900 border border-gray-200 hover:border-gray-400 transition-colors text-center font-funnel-display">
-                  Store Data
+                  Patient Portal
+                </div>
+              </Link>
+              <Link href="/doctor" className="w-full md:w-[200px] md:ml-2">
+                <div className="w-full md:w-[200px] py-3 text-gray-900 border border-gray-200 hover:border-gray-400 transition-colors text-center font-funnel-display">
+                  Doctor Portal
                 </div>
               </Link>
             </div>
